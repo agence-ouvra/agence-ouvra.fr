@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 100" role="img" aria-label="Ouvra">
+  <defs><clipPath id="c"><circle cx="50" cy="50" r="44"/></clipPath></defs>
+  <circle cx="50" cy="50" r="46" fill="#1A2560" stroke="#FFFFFF" stroke-width="4"/>
+  <g clip-path="url(#c)">
+    <path d="M37 78 L63 78 L80 100 L20 100 Z" fill="#FFD257"/>
+    <path d="M37 78 V46 a13 13 0 0 1 26 0 V78 Z" fill="#FFFFFF"/>
+    <path d="M37 78 V46 L47 41 V84 Z" fill="#FF7A59"/>
+  </g>
+  <text x="116" y="71" font-family="Outfit, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="64" letter-spacing="-2" fill="#141B45">ouvra</text>
+</svg>

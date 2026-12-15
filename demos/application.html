@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fournil Margot, application de commande — démonstration Ouvra</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/logo-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--prune:#3a0d22;--rose:#ff9db5;--pale:#ffe6ec;--jaune:#ffd257;--doux:#7b5263}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--rose);color:var(--prune);font:17px/1.45 Gabarito,Arial,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+h1,h2,h3,p{margin:0}h1,h2{line-height:1.02;letter-spacing:-.02em;text-wrap:balance}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+.demo{background:#141414;color:#fff;font-size:14px;display:flex;gap:6px 18px;justify-content:center;flex-wrap:wrap;padding:9px 16px;text-align:center}.demo a{color:var(--jaune);font-weight:700}
+.page{flex:1;display:grid;grid-template-columns:1.1fr auto;gap:clamp(28px,6vw,96px);align-items:center;max-width:1140px;width:100%;margin:0 auto;padding:32px max(5vw,18px)}
+.page h1{font-size:clamp(44px,6.6vw,86px);font-weight:800}.page .i{font-size:21px;max-width:24em;margin:20px 0 30px}
+.ess{list-style:none;margin:0;padding:0;display:grid;max-width:27em;border-top:3px solid var(--prune)}.ess li{padding:13px 0;border-bottom:1px solid #d96f8b;display:flex;gap:14px;font-weight:700}.ess span{flex:none;width:28px;height:28px;border-radius:50%;background:var(--prune);color:#fff;display:grid;place-items:center;font-size:15px}.ess .fait span{background:var(--jaune);color:var(--prune)}
+.tel{width:376px;height:740px;border:11px solid var(--prune);border-radius:54px;background:#fff;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.barre{background:var(--prune);color:#fff;padding:20px 22px 18px;display:flex;justify-content:space-between;align-items:center}.barre b{font-size:22px;font-weight:800}.barre span{font-size:14px;background:#fff;color:var(--prune);border-radius:99px;padding:4px 11px;font-weight:700}
+.vue{flex:1;scrollbar-width:none;overflow-y:auto;padding:18px 18px 24px;overscroll-behavior:contain}.vue[hidden]{display:none}.vue h2{font-size:29px;font-weight:800;margin-bottom:14px}
+.prod{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.prod button{border:0;text-align:left;border-radius:20px;background:var(--pale);padding:12px 14px 14px;position:relative;display:block}.prod button:active{scale:.97}.prod svg{display:block;width:100%;height:74px}.prod b{display:block;line-height:1.15;margin-top:6px}.prod small{font-size:15px;color:var(--doux)}
+.prod i{position:absolute;top:10px;right:10px;min-width:30px;height:30px;border-radius:99px;background:var(--prune);color:#fff;font-style:normal;font-weight:700;display:grid;place-items:center;font-size:16px}.prod .q0 i{background:#fff;color:var(--prune)}
+.lg{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #f3c6d2}.lg div{display:flex;align-items:center;gap:8px}.lg div button{width:40px;height:40px;border-radius:50%;border:2px solid var(--prune);background:none;font-weight:700;font-size:19px;line-height:1}
+.h{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 18px}.h button{border:2px solid var(--prune);border-radius:99px;background:none;min-height:44px;padding:0 15px;font-weight:700}.h button[aria-pressed=true]{background:var(--prune);color:#fff}
+.go{width:100%;min-height:54px;border:0;border-radius:99px;background:var(--jaune);font-weight:800;font-size:18px;display:flex;justify-content:space-between;align-items:center;padding:0 24px}.go.c{justify-content:center}
+.carte{background:var(--prune);color:#fff;border-radius:26px;padding:20px}.carte h3{font-size:21px}.tam{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-top:16px}.tam span{aspect-ratio:1;border-radius:50%;border:2px dashed #a66f85;display:grid;place-items:center;font-weight:800;color:#d9a9ba}.tam .on{background:var(--jaune);border:0;color:var(--prune)}
+.cad{margin-top:16px;font-size:16px;color:var(--doux)}
+.fin{text-align:center;padding-top:26px}.fin svg{width:150px;height:150px}.fin p{color:var(--doux);margin:10px 0 22px}
+.ong{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #f3c6d2;padding:6px 10px 14px}.ong button{border:0;background:none;min-height:52px;border-radius:16px;font-weight:700;font-size:15px;color:var(--doux);position:relative}.ong button[aria-current=page]{background:var(--pale);color:var(--prune)}.ong em{font-style:normal;background:var(--jaune);color:var(--prune);border-radius:99px;padding:1px 7px;margin-left:5px;font-size:14px}
+:focus-visible{outline:3px solid #2f55ff;outline-offset:2px}
+@media(prefers-reduced-motion:no-preference){.vue>*{animation:in .28s ease-out}@keyframes in{from{translate:0 10px;opacity:0}}.tam .neuf{animation:tp .6s .3s cubic-bezier(.2,1.5,.4,1) backwards}@keyframes tp{from{scale:2.4;opacity:0}}}
+footer{background:var(--prune);color:#f2c6d3;padding:20px max(5vw,18px);font-size:15px;text-align:center}
+@media(max-width:860px){.page{grid-template-columns:1fr;justify-items:center;padding-top:26px}.page>div:first-child{width:100%}.page .ess{display:none}.page .i{margin-bottom:0}.tel{width:100%;max-width:376px;height:690px}}
+</style>
+</head>
+<body>
+<div class="demo"><span>Application de démonstration : ce commerce est fictif.</span><a href="https://agence-ouvra.fr/#contact">Je veux une application comme celle-ci</a></div>
+<main class="page"><div><h1>Commandé en chemin, prêt à l'arrivée.</h1><p class="i">L'application du Fournil Margot : on choisit, on passe prendre, on gagne des tampons.</p>
+<ul class="ess" aria-label="À essayer dans le téléphone"><li id="e1"><span>1</span>Touchez un croissant pour l'ajouter</li><li id="e2"><span>2</span>Choisissez une heure dans le panier</li><li id="e3"><span>3</span>Commandez, puis regardez votre carte</li></ul></div>
+<div class="tel"><div class="barre"><b>Fournil Margot</b><span>Ouvert</span></div>
+<div class="vue" id="v-menu"></div><div class="vue" id="v-panier" hidden></div><div class="vue" id="v-carte" hidden></div>
+<nav class="ong" id="ong" aria-label="Application"><button type="button" data-v="menu">Vitrine</button><button type="button" data-v="panier">Panier</button><button type="button" data-v="carte">Ma carte</button></nav></div></main>
+<footer>Fournil Margot, boulangerie fictive. Démonstration créée par <a href="https://agence-ouvra.fr/">Ouvra</a>.</footer>
+<script>
+const $=i=>document.getElementById(i),eur=x=>x.toLocaleString('fr-FR',{minimumFractionDigits:2})+' €';
+const D={
+croissant:'<path d="M14 62C10 32 32 12 60 12s50 20 46 50c-1 8-11 9-14 2-4-12-16-20-32-20S32 52 28 64c-3 7-13 6-14-2z" fill="#e39a3b"/><path d="M32 22l10 25M50 13l3 31M70 13l-3 31M88 22L78 47" stroke="#a8601a" stroke-width="4" stroke-linecap="round"/>',
+baguette:'<g transform="rotate(-24 60 42)"><rect x="4" y="28" width="112" height="28" rx="14" fill="#d98b32"/><path d="M22 33l12 17M42 33l12 17M62 33l12 17M82 33l12 17" stroke="#f7dca8" stroke-width="6" stroke-linecap="round"/></g>',
+tarte:'<path d="M10 40h100l-12 28a8 8 0 0 1-7 5H29a8 8 0 0 1-7-5z" fill="#d98b32"/><ellipse cx="60" cy="40" rx="52" ry="17" fill="#f3bd6b"/><ellipse cx="60" cy="38" rx="44" ry="13" fill="#fff0c9"/><g fill="#d8213f"><circle cx="34" cy="34" r="9"/><circle cx="54" cy="29" r="9"/><circle cx="76" cy="30" r="9"/><circle cx="90" cy="38" r="8"/><circle cx="46" cy="42" r="9"/><circle cx="68" cy="43" r="9"/></g>',
+pain:'<path d="M12 50c0-24 20-38 48-38s48 14 48 38c0 14-10 20-48 20S12 64 12 50z" fill="#b86f28"/><path d="M34 26c10 8 12 22 8 36M60 20c8 10 9 28 4 44M86 27c4 10 4 22-2 34" stroke="#f3d7a4" stroke-width="5" fill="none" stroke-linecap="round"/>',
+cookie:'<circle cx="60" cy="42" r="33" fill="#dda15e"/><g fill="#4b2311"><circle cx="47" cy="30" r="6"/><circle cx="70" cy="27" r="5"/><circle cx="76" cy="47" r="6"/><circle cx="55" cy="52" r="6"/><circle cx="39" cy="48" r="4"/></g>',
+cafe:'<path d="M26 26h58v26a22 22 0 0 1-22 22H48a22 22 0 0 1-22-22z" fill="#fff"/><path d="M84 32h6a11 11 0 0 1 0 22h-7" fill="none" stroke="#fff" stroke-width="7"/><ellipse cx="55" cy="27" rx="29" ry="8" fill="#5b2d16"/><path d="M44 14c-5-5 5-7 0-12M62 14c-5-5 5-7 0-12" stroke="#3a0d22" stroke-width="3" fill="none" stroke-linecap="round"/>'};
+const A=[["croissant","Croissant",1.3],["baguette","Baguette tradition",1.4],["tarte","Tartelette fraise",4.2],["pain","Pain de campagne",3.6],["cookie","Cookie noisette",2.5],["cafe","Café allongé",1.8]];
+const P={};let heure='12 h 10',tampons=6,vue='menu',neuf=-1,fini=false;const svg=k=>`<svg viewBox="0 0 120 84" aria-hidden="true">${D[k]}</svg>`;
+const nb=()=>Object.values(P).reduce((a,b)=>a+b,0),tot=()=>A.reduce((s,a)=>s+(P[a[0]]||0)*a[2],0),fait=i=>$('e'+i).classList.add('fait');
+const R={
+menu(){$('v-menu').innerHTML=`<h2>Sorti du four</h2><div class="prod">${A.map(a=>`<button type="button" data-a="${a[0]}" class="${P[a[0]]?'':'q0'}" aria-label="Ajouter ${a[1]}, ${eur(a[2])}">${svg(a[0])}<b>${a[1]}</b><small>${eur(a[2])}</small><i>${P[a[0]]||'+'}</i></button>`).join('')}</div>`},
+panier(){$('v-panier').innerHTML=fini?`<div class="fin"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#ffd257"/><path d="M34 62l18 18 34-40" fill="none" stroke="#3a0d22" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>Prêt à ${heure}</h2><p>Démonstration : rien n'a été commandé. Dans votre application, la commande arriverait sur votre écran en boutique.</p><button type="button" class="go c" data-v="carte">Voir mon nouveau tampon</button></div>`
+:nb()?`<h2>Votre panier</h2>${A.filter(a=>P[a[0]]).map(a=>`<div class="lg"><b>${a[1]}</b><div><button type="button" data-m="${a[0]}" aria-label="Retirer ${a[1]}">−</button><b>${P[a[0]]}</b><button type="button" data-p="${a[0]}" aria-label="Ajouter ${a[1]}">+</button></div><span>${eur(a[2]*P[a[0]])}</span></div>`).join('')}<h3 style="margin-top:22px">À quelle heure ?</h3><div class="h">${['12 h 10','12 h 30','17 h 45','18 h 15'].map(h=>`<button type="button" data-h="${h}" aria-pressed="${h===heure}">${h}</button>`).join('')}</div><button type="button" class="go" id="cmd"><span>Commander</span><span>${eur(tot())}</span></button>`
+:`<h2>Votre panier est vide</h2><p style="margin-bottom:20px">Ajoutez un croissant, il est encore chaud.</p><button type="button" class="go c" data-v="menu">Voir la vitrine</button>`},
+carte(){$('v-carte').innerHTML=`<h2>Ma carte</h2><div class="carte"><h3>${tampons<10?'Plus que '+(10-tampons)+(10-tampons>1?' tampons':' tampon'):'Carte complète'}</h3><div class="tam">${Array.from({length:10},(_,i)=>`<span class="${i<tampons?'on':''}${i===neuf?' neuf':''}">${i===9?'★':i+1}</span>`).join('')}</div></div><p class="cad">${tampons<10?'Un tampon par commande. Au dixième, une tartelette est offerte.':'Votre tartelette est offerte à la prochaine commande.'}</p>`;neuf=-1}};
+const montre=v=>{vue=v;for(const k of['menu','panier','carte'])$('v-'+k).hidden=k!==v;R[v]();$('v-'+v).scrollTop=0;ong()};
+const ong=()=>document.querySelectorAll('#ong button').forEach(b=>{b.dataset.v===vue?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current');if(b.dataset.v==='panier')b.innerHTML='Panier'+(nb()?`<em>${nb()}</em>`:'')});
+document.querySelector('.tel').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.v){if(d.v!=='panier')fini=false;montre(d.v);return}
+ if(d.a){fini=false;P[d.a]=(P[d.a]||0)+1;b.classList.remove('q0');b.querySelector('i').textContent=P[d.a];ong();fait(1);return}
+ if(d.p)P[d.p]++;if(d.m)P[d.m]--;if(d.h){heure=d.h;fait(2)}
+ if(b.id==='cmd'){fini=true;if(tampons<10){neuf=tampons;tampons++}Object.keys(P).forEach(k=>P[k]=0);fait(3)}
+ const sel=d.p?`[data-p=${d.p}]`:d.m?`[data-m=${d.m}]`:d.h?`[data-h="${d.h}"]`:null;R[vue]();ong();if(sel)document.querySelector(sel)?.focus()};
+montre('menu');
+</script>
+</body>
+</html>

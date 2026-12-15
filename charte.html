@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ouvra — charte graphique</title>
+<meta name="claude:search" content="Charte graphique d'une agence web : logo et ses variantes, zone de protection, couleurs avec codes HEX et RGB, typographie, ton de voix et exemples d'application (carte de visite, post Instagram, signature e-mail). Mise en page de guide de marque, bandes bleu nuit et rayures de store.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: guide de marque net et pratique.
+   IDEA: le cahier d'enseigne d'un commerçant, planches numérotées par sujet.
+   PICTURE: le logo en grand sur fond bleu nuit, puis les planches.
+   COLOUR and TYPE: bleu nuit, jaune lumière, corail ; Outfit.
+   LAYOUT: bandes pleine largeur, grilles de planches. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0E1433);--ink:light-dark(#141B45,#F1F3FC);--soft:light-dark(#545B78,#B9C0E0);--line:light-dark(#E0E3EF,#2A3468);--card:light-dark(#F2F4FB,#161D47);--nuit:#1A2560;--yel:#FFD257}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Outfit,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.wrap{max-width:1200px;margin:0 auto}
+h1,h2,h3{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,60px)}h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:10px}h3{font-size:19px}
+p{margin:0}.lead{color:var(--soft);max-width:40em;margin-bottom:32px}
+a{color:inherit}
+.top{background:var(--nuit);color:#fff}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.top .lead{color:#D5DAF2;margin:18px 0 0}
+.big{width:100%;max-width:520px;height:auto}
+.scroll{display:flex;gap:18px;overflow-x:auto;padding:14px max(5vw,16px);border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:3}
+.scroll a{flex:none;text-decoration:none;font-weight:500;padding:6px 0}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.tile{border-radius:18px;border:1px solid var(--line);overflow:hidden;background:var(--card)}
+.tile .show{aspect-ratio:16/10;display:grid;place-items:center;padding:28px}
+.tile .show svg{width:100%;max-width:240px;height:auto}
+.tile .cap{padding:14px 18px;border-top:1px solid var(--line)}.tile .cap p{color:var(--soft);font-size:15px}
+.sw{border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.sw .c{height:130px;display:flex;align-items:flex-end;padding:14px;font-weight:800;font-size:20px}
+.sw .d{padding:14px 16px;display:grid;gap:2px;font-size:15px}.sw .d span{color:var(--soft)}
+.copy{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;min-height:36px;padding:0 10px;cursor:pointer;justify-self:start;margin-top:6px}
+.type{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.spec{border-top:3px solid var(--ink);padding-top:16px}
+.spec .s{font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:10px 0}
+.spec p{color:var(--soft)}
+table{width:100%;border-collapse:collapse;font-size:16px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--soft);font-weight:500}
+.dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.dos ul{margin:10px 0 0;padding-left:20px;display:grid;gap:8px}
+.dos .yes h3{color:light-dark(#22713A,#7FD69A)}.dos .no h3{color:light-dark(#B23A1C,#FF9B82)}
+.apps{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:start}
+.card{aspect-ratio:85/55;border-radius:10px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 12px 28px rgba(0,0,0,.18)}
+.tile text,.card text,.big text{letter-spacing:-.045em}.insta{aspect-ratio:1;border-radius:12px;background:var(--nuit);color:#fff;padding:26px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.insta b{font-size:30px;line-height:1.05;letter-spacing:-.02em}
+.awn{height:26px;background:repeating-linear-gradient(90deg,#fff 0 40px,#FF7A59 40px 80px)}
+.sig{border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;gap:14px;align-items:center;background:var(--bg)}
+.sig svg{width:48px;height:48px;flex:none}.sig p{font-size:15px;color:var(--soft)}
+@media(max-width:760px){.top .wrap,.type,.dos{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <clipPath id="mc"><circle cx="50" cy="50" r="44"/></clipPath>
+  <symbol id="m-nuit" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#1A2560" stroke="#1A2560" stroke-width="4"/><g clip-path="url(#mc)"><path d="M37 78H63L80 100H20Z" fill="#FFD257"/><path d="M37 78V46a13 13 0 0 1 26 0V78Z" fill="#fff"/><path d="M37 78V46L47 41V84Z" fill="#FF7A59"/></g></symbol>
+  <symbol id="m-cercle" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#1A2560" stroke="#fff" stroke-width="4"/><g clip-path="url(#mc)"><path d="M37 78H63L80 100H20Z" fill="#FFD257"/><path d="M37 78V46a13 13 0 0 1 26 0V78Z" fill="#fff"/><path d="M37 78V46L47 41V84Z" fill="#FF7A59"/></g></symbol>
+  <symbol id="m-mono" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#141B45" stroke="#141B45" stroke-width="4"/><g clip-path="url(#mc)"><path d="M37 78H63L80 100H20Z" fill="#fff" opacity=".45"/><path d="M37 78V46a13 13 0 0 1 26 0V78Z" fill="#fff"/><path d="M37 78V46L47 41V84Z" fill="#141B45"/></g></symbol>
+</defs></svg>
+
+<header class="band top"><div class="wrap">
+  <div>
+    <h1>Charte graphique Ouvra</h1>
+    <p class="lead">Le logo est une porte ouverte dans un cercle, avec la lumière qui sort sur le trottoir : un commerce ouvert, même la nuit. Ce guide fixe comment l'utiliser partout, du site aux réseaux sociaux.</p>
+    <p style="margin-top:22px"><a href="index.html" style="font-weight:700">← Voir le site</a></p>
+  </div>
+  <svg class="big" viewBox="0 0 330 100" role="img" aria-label="Logo Ouvra en blanc"><use href="#m-cercle" width="100" height="100"/><text x="116" y="71" font-family="Outfit, Arial Black, sans-serif" font-weight="800" font-size="62" letter-spacing="-2" fill="#fff">ouvra</text></svg>
+</div></header>
+
+<nav class="scroll" aria-label="Sections"><a href="#logo">Logo</a><a href="#couleurs">Couleurs</a><a href="#typo">Typographie</a><a href="#voix">Ton</a><a href="#usages">Applications</a><a href="#fichiers">Fichiers</a></nav>
+
+<section class="band" id="logo"><div class="wrap">
+  <h2>Logo</h2>
+  <p class="lead">Le nom s'écrit toujours en minuscules : « ouvra ». Le symbole seul sert d'icône (favicon, photo de profil, application).</p>
+  <div class="grid">
+    <div class="tile"><div class="show" style="background:#fff"><svg viewBox="0 0 330 100"><use href="#m-nuit" width="100" height="100"/><text x="116" y="71" font-family="Outfit, Arial Black, sans-serif" font-weight="800" font-size="62" letter-spacing="-2" fill="#141B45">ouvra</text></svg></div><div class="cap"><h3>Version principale</h3><p>Sur fond blanc ou clair.</p></div></div>
+    <div class="tile"><div class="show" style="background:#1A2560"><svg viewBox="0 0 330 100"><use href="#m-cercle" width="100" height="100"/><text x="116" y="71" font-family="Outfit, Arial Black, sans-serif" font-weight="800" font-size="62" letter-spacing="-2" fill="#fff">ouvra</text></svg></div><div class="cap"><h3>Sur bleu nuit</h3><p>Couvertures, affiches, réseaux sociaux.</p></div></div>
+    <div class="tile"><div class="show" style="background:#0E1433"><svg viewBox="0 0 330 100"><use href="#m-cercle" width="100" height="100"/><text x="116" y="71" font-family="Outfit, Arial Black, sans-serif" font-weight="800" font-size="62" letter-spacing="-2" fill="#fff">ouvra</text></svg></div><div class="cap"><h3>Sur fond sombre</h3><p>Pied de page, mode sombre, vidéo.</p></div></div>
+    <div class="tile"><div class="show" style="background:#fff"><svg viewBox="0 0 100 100" style="max-width:120px"><use href="#m-nuit"/></svg></div><div class="cap"><h3>Symbole seul</h3><p>Taille minimale : 24 px à l'écran, 8 mm imprimé.</p></div></div>
+    <div class="tile"><div class="show" style="background:#fff"><svg viewBox="0 0 330 100"><use href="#m-mono" width="100" height="100"/><text x="116" y="71" font-family="Outfit, Arial Black, sans-serif" font-weight="800" font-size="62" letter-spacing="-2" fill="#141B45">ouvra</text></svg></div><div class="cap"><h3>Une couleur</h3><p>Tampon, gravure, impression noir et blanc.</p></div></div>
+    <div class="tile"><div class="show" style="background:#fff"><svg viewBox="-30 -30 160 160" style="max-width:170px"><rect x="-30" y="-30" width="160" height="160" fill="none"/><rect x="-26" y="-26" width="152" height="152" fill="none" stroke="#FF7A59" stroke-dasharray="4 4"/><use href="#m-nuit" width="100" height="100"/><text x="50" y="-10" text-anchor="middle" font-size="10" fill="#545B78" font-family="Outfit">¼ du cercle</text></svg></div><div class="cap"><h3>Zone de protection</h3><p>Laisser autour du logo un espace égal au quart du cercle.</p></div></div>
+  </div>
+  <div class="dos" style="margin-top:36px">
+    <div class="no"><h3>À éviter</h3><ul><li>Changer les couleurs du symbole ou le déformer.</li><li>Écrire « OUVRA » en capitales ou « Ouvra » avec une majuscule dans le logo.</li><li>Poser le logo sans cercle blanc sur un fond bleu, ou sur une photo chargée.</li><li>Ajouter une ombre, un contour ou un dégradé.</li></ul></div>
+    <div class="yes"><h3>À faire</h3><ul><li>Utiliser les fichiers SVG fournis.</li><li>Choisir la version à cercle blanc sur bleu nuit ou sur photo sombre.</li><li>Garder la zone de protection libre.</li><li>Dans un texte, écrire « Ouvra » avec une majuscule, comme un nom propre.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band" id="couleurs" style="background:var(--card)"><div class="wrap">
+  <h2>Couleurs</h2>
+  <p class="lead">Le bleu nuit porte la marque, le jaune attire l'œil vers le bouton à toucher, le corail vient en petites touches : la porte, le store.</p>
+  <div class="grid" id="sw"></div>
+  <p style="margin-top:20px;color:var(--soft)">Proportions conseillées : 60 % blanc, 30 % bleu nuit, 10 % jaune et corail. Sur jaune ou corail, le texte s'écrit toujours en encre, jamais en blanc.</p>
+</div></section>
+
+<section class="band" id="typo"><div class="wrap">
+  <h2>Typographie</h2>
+  <p class="lead">Une seule famille, <b>Outfit</b> (Google Fonts, gratuite pour usage commercial). Ses formes rondes sont lisibles et accueillantes, comme une enseigne allumée. Police de secours : Arial.</p>
+  <div class="type">
+    <div class="spec"><span>Titres · Outfit ExtraBold 800</span><div class="s" style="font-size:clamp(34px,5vw,52px)">Votre commerce, ouvert en ligne.</div><p>Interligne 1,05, approche légèrement serrée (−2 %).</p></div>
+    <div class="spec"><span>Texte · Outfit Regular 400 et Medium 500</span><div class="s" style="font-size:17px;font-weight:400;letter-spacing:0;line-height:1.55">On crée des sites simples, rapides et beaux pour les restaurants et les commerces de quartier. Vos clients vous trouvent, voient votre carte et réservent.</div><p>17 px à l'écran, 10 pt imprimé, interligne 1,55.</p></div>
+  </div>
+  <div class="scroll" style="position:static;padding:0;border:0;margin-top:32px">
+  <table><thead><tr><th>Usage</th><th>Graisse</th><th>Taille écran</th><th>Taille imprimé</th></tr></thead><tbody>
+    <tr><td>Grand titre</td><td>800</td><td>40–64 px</td><td>28–40 pt</td></tr>
+    <tr><td>Titre de section</td><td>800</td><td>30–46 px</td><td>18–24 pt</td></tr>
+    <tr><td>Sous-titre, bouton</td><td>700</td><td>17–21 px</td><td>11–13 pt</td></tr>
+    <tr><td>Texte courant</td><td>400</td><td>17 px</td><td>10 pt</td></tr>
+  </tbody></table></div>
+</div></section>
+
+<section class="band" id="voix" style="background:var(--card)"><div class="wrap">
+  <h2>Ton de voix</h2>
+  <p class="lead">On parle comme un commerçant à un autre : direct, chaleureux, sans jargon.</p>
+  <div class="scroll" style="position:static;padding:0;border:0">
+  <table><thead><tr><th>Plutôt</th><th>Pas</th></tr></thead><tbody>
+    <tr><td>« Vos clients vous trouvent sur Google. »</td><td>« Optimisation SEO de votre visibilité organique. »</td></tr>
+    <tr><td>« Un devis clair et gratuit avant de commencer. »</td><td>« Tarification modulable selon le périmètre fonctionnel. »</td></tr>
+    <tr><td>« Vous changez votre carte depuis votre téléphone. »</td><td>« Back-office CMS responsive. »</td></tr>
+    <tr><td>Vouvoiement, phrases courtes</td><td>Tutoiement, superlatifs, anglicismes</td></tr>
+  </tbody></table></div>
+</div></section>
+
+<section class="band" id="usages"><div class="wrap">
+  <h2>Applications</h2>
+  <p class="lead">Exemples de mise en forme. Les coordonnées sont à compléter.</p>
+  <div class="apps">
+    <div><div class="card" style="background:#1A2560;color:#fff"><svg viewBox="0 0 330 100" style="width:150px"><use href="#m-cercle" width="100" height="100"/><text x="116" y="71" font-family="Outfit, Arial Black, sans-serif" font-weight="800" font-size="62" letter-spacing="-2" fill="#fff">ouvra</text></svg><span style="font-weight:700">Sites web pour commerces et restaurants</span></div><p style="margin-top:10px;color:var(--soft)">Carte de visite, recto</p></div>
+    <div><div class="card" style="background:#fff;color:#141B45;border:1px solid var(--line)"><div><b style="font-size:20px">Votre nom</b><br><span style="color:#545B78">Fondateur · création de sites</span></div><div style="font-size:14px;line-height:1.6">contact@agence-ouvra.fr<br>agence-ouvra.fr<br>Téléphone</div></div><p style="margin-top:10px;color:var(--soft)">Carte de visite, verso</p></div>
+    <div><div class="insta"><div class="awn" style="margin:-26px -26px 0"></div><b>Votre carte change ? Votre site aussi, en 2 minutes.</b><div style="display:flex;align-items:center;gap:10px;font-weight:700"><svg viewBox="0 0 100 100" style="width:36px"><use href="#m-cercle"/></svg>ouvra</div></div><p style="margin-top:10px;color:var(--soft)">Publication Instagram</p></div>
+    <div><div class="sig"><svg viewBox="0 0 100 100"><use href="#m-nuit"/></svg><div><b>Votre nom</b><p>Ouvra · sites web pour commerces<br>contact@agence-ouvra.fr · agence-ouvra.fr</p></div></div><p style="margin-top:10px;color:var(--soft)">Signature e-mail</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="fichiers" style="background:#0E1433;color:#F1F3FC"><div class="wrap">
+  <h2>Fichiers du logo</h2>
+  <p class="lead" style="color:#B9C0E0">Dans le dossier <b style="color:#fff">assets</b> : <b style="color:#fff">logo-horizontal.svg</b> (principal), <b style="color:#fff">logo-horizontal-blanc.svg</b> (sur bleu nuit ou sombre), <b style="color:#fff">logo-mark.svg</b> (symbole, favicon, profils).</p>
+</div></section>
+
+<script>
+{
+const cols=[["Bleu nuit","#1A2560","26, 37, 96","Couleur de marque : logo, grands aplats.","#fff"],["Jaune lumière","#FFD257","255, 210, 87","Boutons et point le plus important.","#141B45"],["Corail","#FF7A59","255, 122, 89","Petites touches : porte, store, repères.","#141B45"],["Encre","#141B45","20, 27, 69","Textes sur fond clair.","#fff"],["Nuit profonde","#0E1433","14, 20, 51","Pied de page et mode sombre.","#fff"],["Blanc","#FFFFFF","255, 255, 255","Fond principal, respiration.","#141B45"]];
+const box=document.getElementById('sw');
+box.innerHTML=cols.map((c,i)=>`<div class="sw"><div class="c" style="background:${c[1]};color:${c[4]}">${c[0]}</div><div class="d"><b>${c[1]}</b><span>RGB ${c[2]}</span><span>${c[3]}</span><button class="copy" type="button" data-i="${i}">Copier ${c[1]}</button></div></div>`).join('');
+box.addEventListener('click',async e=>{const b=e.target.closest('.copy');if(!b)return;const v=cols[b.dataset.i][1];try{await navigator.clipboard.writeText(v);b.textContent='Copié'}catch(_){b.textContent=v}});
+}
+</script>
+</body>
+</html>

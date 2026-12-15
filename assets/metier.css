@@ -1,0 +1,28 @@
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0E1433);--ink:light-dark(#141B45,#F3F4FC);--soft:light-dark(#545B78,#B9C0E0);--nuit:#1A2560;--yel:#FFD257;--cor:#FF7A59;--acc:light-dark(#1A2560,#FFD257);--foc:light-dark(#1A2560,#FFD257);--line:light-dark(#E0E3EF,#2A3468);--card:light-dark(#F2F4FB,#18204D)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Outfit,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}p,h1,h2,h3{margin:0}h1,h2,h3{line-height:1.08;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(38px,5.6vw,76px);line-height:1.02;letter-spacing:-.02em}h2{font-size:clamp(30px,4.2vw,52px);letter-spacing:-.018em}h3{font-size:21px;letter-spacing:-.01em}
+.w{max-width:1200px;margin:0 auto}.band{padding:clamp(48px,7vw,92px) max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid currentColor}
+.btn.main{background:var(--yel);border-color:var(--yel);color:#141B45}.btn.main:hover{background:#FFC02E;border-color:#FFC02E}.hero,footer{--foc:#FFD257}.fin{--foc:#141B45}
+:focus-visible{outline:3px solid var(--foc);outline-offset:2px}
+.nav{border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}.nav .w{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:28px;letter-spacing:-.04em}.logo img{width:40px;height:40px}
+.hero{background:var(--nuit);color:#fff;padding-bottom:0}.hero .w{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:end}
+.hero .t{padding-bottom:clamp(44px,6vw,80px)}.hero p{font-size:clamp(17px,1.6vw,20px);margin:20px 0 28px;color:#fff}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.vue{position:relative;display:block;padding-right:9%}.vue img{display:block;width:100%;height:auto}
+.vue .o{border-radius:14px 14px 0 0;border:6px solid #0A0F2B;border-bottom:0}.vue .m{position:absolute;right:0;bottom:0;width:27%;border:5px solid #0A0F2B;border-bottom:0;border-radius:18px 18px 0 0}
+.awning{height:28px;background:repeating-linear-gradient(90deg,var(--cor) 0 44px,#fff 44px 88px);--m:radial-gradient(circle at 22px 14px,#000 14px,#0000 14.5px) 0 0/44px 28px repeat-x,linear-gradient(#000 0 0) 0 0/100% 14px no-repeat;-webkit-mask:var(--m);mask:var(--m)}
+.q{width:100%;border-collapse:collapse;margin-top:32px;border-top:3px solid var(--ink)}.q th,.q td{text-align:left;vertical-align:top;padding:20px 0;border-bottom:1px solid var(--line)}
+.q th{width:40%;padding-right:32px;font-size:21px;line-height:1.25;font-weight:800;letter-spacing:-.01em}.q td{color:var(--soft)}
+.alt{background:var(--card)}.duo{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,5vw,72px)}
+.duo>div>p{color:var(--soft);margin-top:16px}.pts{display:grid;gap:24px}.pts p{color:var(--soft);margin-top:6px}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:700;font-size:19px;padding:18px 36px 18px 0;list-style:none;position:relative}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:28px;color:var(--acc)}details[open] summary::after{content:"–"}details p{padding-bottom:20px;color:var(--soft)}
+.fin{background:var(--yel);color:#141B45}.fin .w{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}.fin p{margin-top:10px;max-width:36em}
+footer{background:#0E1433;color:#B9C0E0;font-size:15px;padding:32px max(5vw,16px)}footer .w{display:flex;gap:8px 24px;flex-wrap:wrap}footer a{display:inline-flex;align-items:center;min-height:32px}
+@media(max-width:820px){.hero .w,.duo{grid-template-columns:1fr}.hero .t{padding-bottom:0}.q,.q tbody,.q tr,.q th,.q td{display:block;width:100%}.q tr{border-bottom:1px solid var(--line);padding:18px 0}.q th,.q td{border:0;padding:0}.q td{margin-top:6px}}
+p{text-wrap:pretty}.nav .logo{view-transition-name:logo}
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
